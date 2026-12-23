@@ -32,7 +32,7 @@ jobs:
   podling:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: |
           docker run --rm -v "$PWD:/work" -w /work -e GITHUB_TOKEN ghcr.io/shivaswaroop40/podling:v1 \
             --user "$GITHUB_REPOSITORY_OWNER" --role "what you do" --fields "things you care about"
